@@ -1,6 +1,6 @@
 export const profile = {
   name: "Emon",
-  title: "Lead Software Engineer · Octopi Digital",
+  title: "Software Engineer",
   tagline:
     "I lead a 20+ person squad, mentor 100+ industry newcomers, and turn vague requirements into healthcare, HR, CRM, and AI products that people actually use.",
   location: "Dhaka, Bangladesh · Remote friendly",
